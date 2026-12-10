@@ -18,7 +18,7 @@
     "babel-loader": "^8.2.5",
     "webpack": "^5.74.0",
     "webpack-cli": "^4.10.0",
-    "webpack-dev-server": "^4.11.1"
+    "webpack-dev-server": "^6.1.0"
   },
   "dependencies": {
     "@builder.io/commerce-plugin-tools": "^0.3.0",
